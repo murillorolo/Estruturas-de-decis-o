@@ -1,0 +1,177 @@
+1. Simulador de CDB: Algoritmo "Simulador_CDB"
+Var
+   valor, prazo: real
+Inicio
+   Escreva("Digite o valor a investir: R$ ")
+   Leia(valor)
+   Escreva("Digite o prazo em meses: ")
+   Leia(prazo)
+   
+   Se (prazo > 12) Entao
+      Escreval("Taxa aplicada: 12% ao ano.")
+   Senao
+      Escreval("Taxa aplicada: 8% ao ano.")
+   FimSe
+FimAlgoritmo
+2. Viagem para copa do mundo 2026: Algoritmo "Copa_2026"
+Var
+   acumulado, falta: real
+Inicio
+   Escreva("Quanto você já economizou? R$ ")
+   Leia(acumulado)
+   
+   Se (acumulado >= 25000) Entao
+      Escreval("Partiu América do Norte!")
+   Senao
+      falta <- 25000 - acumulado
+      Escreval("Ainda faltam R$ ", falta, " para atingir a meta.")
+   FimSe
+FimAlgoritmo
+3.Filtro de candidato em tecnologia: Algoritmo "Filtro_Recrutamento"
+Var
+   idade, projetos: inteiro
+Inicio
+   Escreva("Informe sua idade: ")
+   Leia(idade)
+   Escreva("Quantos projetos você tem no GitHub? ")
+   Leia(projetos)
+   
+   Se (idade > 18) E (projetos >= 5) Entao
+      Escreval("Aprovado para a entrevista!")
+   Senao
+      Escreval("Não atende aos requisitos mínimos.")
+   FimSe
+FimAlgoritmo
+4.Categorização de Atletas de E-sports: Algoritmo "Categorizacao_Lol"
+Var
+   idade: inteiro
+Inicio
+   Escreva("Digite a idade do jogador: ")
+   Leia(idade)
+   
+   Se (idade >= 12) E (idade <= 14) Entao
+      Escreval("Categoria: Mirim")
+   Senao
+      Se (idade >= 15) E (idade <= 17) Entao
+         Escreval("Categoria: Junior")
+      Senao
+         Se (idade >= 18) E (idade <= 25) Entao
+            Escreval("Categoria: Profissional")
+         Senao
+            Se (idade > 25) Entao
+               Escreval("Categoria: Master")
+            FimSe
+         FimSe
+      FimSe
+   FimSe
+FimAlgoritmo
+5.Verificador de Dividendos: Algoritmo "Verificador_Dividendos"
+Var
+   dy: real
+Inicio
+   Escreva("Informe o Dividend Yield (DY): ")
+   Leia(dy)
+   
+   Se (dy > 6) Entao
+      Escreval("Estratégia de Renda Passiva OK")
+   Senao
+      Se (dy >= 4) Entao
+         Escreval("Atenção: Rendimento Médio")
+      Senao
+         Escreval("Rendimento Baixo")
+      FimSe
+   FimSe
+FimAlgoritmo
+6.Sistema de Cashback Progressivo: Algoritmo "Cashback_Progressivo"
+Var
+   gasto, cashback: real
+Inicio
+   Escreva("Informe o valor total da compra: R$ ")
+   Leia(gasto)
+   
+   Se (gasto > 500) Entao
+      cashback <- gasto * 0.10
+   Senao
+      Se (gasto >= 200) Entao
+         cashback <- gasto * 0.05
+      Senao
+         cashback <- 0
+      FimSe
+   FimSe
+   
+   Escreval("Valor do benefício (Cashback): R$ ", cashback)
+FimAlgoritmo
+7.Validador de Pix Agendado: Algoritmo "Validador_Pix"
+Var
+   valor, saldo, cheque: real
+Inicio
+   Escreva("Valor da transferência: R$ ")
+   Leia(valor)
+   Escreva("Saldo atual: R$ ")
+   Leia(saldo)
+   
+   Se (saldo >= valor) Entao
+      Escreval("Transação realizada")
+   Senao
+      Escreva("Informe seu limite de cheque especial: R$ ")
+      Leia(cheque)
+      Se ((saldo + cheque) >= valor) Entao
+         Escreval("Transação via Cheque Especial")
+      Senao
+         Escreval("Saldo Insuficiente")
+      FimSe
+   FimSe
+FimAlgoritmo
+8.Análise de Criptoativos: Algoritmo "Analise_Cripto"
+Var
+   nome: caractere
+   variacao: real
+Inicio
+   Escreva("Nome da criptomoeda: ")
+   Leia(nome)
+   Escreva("Variação nas últimas 24h (%): ")
+   Leia(variacao)
+   
+   Se (variacao > 10) Entao
+      Escreval("Alta Relevante")
+   Senao
+      Se (variacao < -10) Entao
+         Escreval("Correção Forte")
+      Senao
+         Escreval("Estabilidade")
+      FimSe
+   FimSe
+FimAlgoritmo
+9.Calculadora de Imposto sobre Importação: Algoritmo "Imposto_Importacao"
+Var
+   valor, imposto: real
+Inicio
+   Escreva("Valor do produto (US$): ")
+   Leia(valor)
+   
+   Se (valor > 50) Entao
+      imposto <- valor * 0.60
+   Senao
+      imposto <- valor * 0.17
+   FimSe
+   
+   Escreval("O valor final do imposto é: US$ ", imposto)
+FimAlgoritmo
+10.Ranking de Streaming: Algoritmo "Ranking_Streaming"
+Var
+   telas: inteiro
+Inicio
+   Escreva("Quantas telas deseja usar simultaneamente? ")
+   Leia(telas)
+   
+   Escolha telas
+      Caso 1
+         Escreval("Plano Mobile")
+      Caso 2
+         Escreval("Plano Padrão")
+      Caso 4
+         Escreval("Plano Premium")
+      OutroCaso
+         Escreval("Opção Inválida")
+   FimEscolha
+FimAlgoritmo
